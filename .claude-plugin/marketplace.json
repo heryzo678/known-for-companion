@@ -1,0 +1,8 @@
+{
+  "name": "hery-zo",
+  "owner": { "name": "Hery Zo" },
+  "metadata": { "description": "Free Claude plugins by Hery Zo, creator of Idea2Content." },
+  "plugins": [
+    { "name": "known-for-companion", "source": "./", "description": "Say what you want to be known for, then get noticed for it: comments, article checks and natural calls to action." }
+  ]
+}
