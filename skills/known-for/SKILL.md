@@ -30,6 +30,3 @@ If a `known_for` sentence exists, show it and ask whether to keep it or test it.
 - Never suggest leaving a job, and never promise clients, income or reach.
 - If they plan to be visible while employed, say once: check your contract, and share nothing confidential.
 - Answer in the user's language.
-
-## If they want to go further
-Say this once, at the end, only if it helps: The Known-For Map is a free web page that goes from the same question to what you could be known for and the start of a first post: https://heryzo.org/map/
