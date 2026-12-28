@@ -6,6 +6,9 @@
   "author": { "name": "Hery Zo", "url": "https://heryzo.org" },
   "homepage": "https://heryzo.org",
   "repository": "https://github.com/heryzo678/known-for-companion",
+  "supportUrl": "https://github.com/heryzo678/known-for-companion/issues",
+  "documentationUrl": "https://github.com/heryzo678/known-for-companion#readme",
+  "privacyPolicyUrl": "https://github.com/heryzo678/known-for-companion#what-it-does-with-your-data",
   "license": "MIT",
   "keywords": ["personal-branding", "expertise", "positioning", "content", "substack", "seo", "idea2content"]
 }

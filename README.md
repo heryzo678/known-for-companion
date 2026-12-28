@@ -42,6 +42,7 @@ Not sure where to start? [The Known-For Map](https://heryzo.org/map/) is free an
 - It never posts, likes, follows or sends anything. You publish by hand.
 - It reads your Idea2Content profile files if they are there, and never changes them.
 - It can save two small files in your folder, only after your yes: `known-for.md` and `comment-log.md`.
+- `comment-log.md` can contain the names of people you commented on. Both files stay in your folder: Hery Zo never receives them, and you can delete them at any time. Claude handles what it reads under your Claude plan's own terms.
 - If you ask it to look for posts, Claude uses the search or browsing tools you already have.
 
 ## Good to know
