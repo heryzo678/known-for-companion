@@ -13,14 +13,16 @@ People at work know what you're good at. Outside, your job title doesn't tell th
 
 ## Install
 
-In Claude Code:
+**In Claude:** open [Known-For Companion in Claude's plugin directory](https://claude.ai/customize/plugins/id/6c27f244-314e-4492-86ae-90d5b137fc70%40anthropic-plugin-directory?via=directory), sign in, and add it.
+
+**Or in Claude Code**, with these two commands:
 
 ```
 /plugin marketplace add heryzo678/known-for-companion
 /plugin install known-for-companion@hery-zo
 ```
 
-You need a Claude plan that includes Claude Code. The plugin itself is free.
+For these commands, you need a Claude plan that includes Claude Code. The plugin itself is free.
 
 ## Does it work with Idea2Content?
 
