@@ -11,17 +11,6 @@ People at work know what you're good at. Outside, your job title doesn't tell th
 | "Check my article" | A search title, a description, a short address, and the two changes that matter most |
 | "Write a bridge to my call to action" | Three transitions written for your piece, so your link feels like the next step |
 
-## Install
-
-In Claude Code:
-
-```
-/plugin marketplace add heryzo678/known-for-companion
-/plugin install known-for-companion@hery-zo
-```
-
-You need a Claude plan that includes Claude Code. The plugin itself is free.
-
 ## Does it work with Idea2Content?
 
 Yes, and it works best that way. If your [Idea2Content](https://heryzo.org/idea2content.html) profile is in your project files, the plugin reads what you want to be known for, who you speak to and your stories, so you don't explain them again. Idea2Content is a paid product by the same author.
@@ -34,7 +23,7 @@ No profile yet? Start with one rough sentence about what people ask you for.
 | Content | Checks and improves what you wrote | Turns one idea into several angles, then a carousel, post, email, article or reel script |
 | Look | None | Visuals in your brand |
 
-Not sure where to start? [The Known-For Map](https://heryzo.org/map/) is free and needs no installation.
+Not sure where to start? [The Known-For Map](https://heryzo.org/map/) is free and opens in your browser.
 
 ## What it does with your data
 
@@ -50,7 +39,7 @@ Not sure where to start? [The Known-For Map](https://heryzo.org/map/) is free an
 - No promise of followers, clients, income or ranking.
 - If you have an employer, check your contract and keep names and confidential details out of what you publish.
 - Provided as is, without warranty or personal support. See the [licence](LICENSE). To report a problem or a security concern, open an issue on GitHub or write to hi@heryzo.org.
-- If a helper doesn't start, call it by name, for example `/known-for-companion:article-check`.
+- If a helper doesn't start, ask with the words in the table above, for example "Check my article".
 - Independent project, not affiliated with Anthropic.
 
 ## Questions people ask
