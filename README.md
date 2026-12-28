@@ -48,7 +48,8 @@ Not sure where to start? [The Known-For Map](https://heryzo.org/map/) is free an
 
 - No promise of followers, clients, income or ranking.
 - If you have an employer, check your contract and keep names and confidential details out of what you publish.
-- Provided as is, without support or warranty. See the [licence](LICENSE).
+- Provided as is, without warranty or personal support. See the [licence](LICENSE). To report a problem or a security concern, open an issue on GitHub or write to hi@heryzo.org.
+- If a helper doesn't start, call it by name, for example `/known-for-companion:article-check`.
 - Independent project, not affiliated with Anthropic.
 
 ## Questions people ask
