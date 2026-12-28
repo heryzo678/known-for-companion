@@ -22,11 +22,11 @@ In Claude Code:
 
 You need a Claude plan that includes Claude Code. The plugin itself is free.
 
-## Does it work without Idea2Content?
+## Does it work with Idea2Content?
 
-Yes. Start with one rough sentence about what people ask you for.
+Yes, and it works best that way. If your [Idea2Content](https://heryzo.org/idea2content.html) profile is in your project files, the plugin reads what you want to be known for, who you speak to and your stories, so you don't explain them again. Idea2Content is a paid product by the same author.
 
-It works better with [Idea2Content](https://heryzo.org/idea2content.html), a paid product by the same author. If your Idea2Content profile is in your project files, the plugin reads what you want to be known for, who you speak to and your stories, so you don't explain them again.
+No profile yet? Start with one rough sentence about what people ask you for.
 
 | | This plugin (free) | Idea2Content (paid) |
 |---|---|---|
